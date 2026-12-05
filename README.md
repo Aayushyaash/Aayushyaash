@@ -1,15 +1,15 @@
 <div align="center">
-  <img width="100%" src="assets/cover.png" alt="Aayush Yash — Cover Banner" />
+  <img width="100%" src="assets/cover.webp" alt="Aayush Yash — Cover Banner" />
 </div>
 
-<h1 align="center">Hi <img src="assets/emojis/Person Raising Hand Medium-Dark Skin Tone.png" width="30px" height="30px" valign="middle" alt="Wave"/>, I'm Aayush Yash</h1>
-<h3 align="center">Python Backend &amp; AI Engineer | Document Intelligence • RAG • Agent Tooling</h3>
+<h1 align="center">Hi <img src="assets/emojis/Person%20Raising%20Hand%20Medium-Dark%20Skin%20Tone.png" width="30px" height="30px" valign="middle" alt="Wave"/>, I'm Aayush Yash</h1>
+<h3 align="center">Software Engineer | Python • Backend Systems • AI Applications</h3>
 
 <p align="center">
   <a href="https://aayushyaash.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-161b22?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/aayush-yash" target="_blank">
+  <a href="https://linkedin.com/in/aayush-yash">
     <img src="https://img.shields.io/badge/LinkedIn-Aayush_Yash-0077B5?style=flat-square&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
   </a>
   <a href="mailto:aayushyaash@outlook.com">
@@ -18,16 +18,16 @@
   <img src="https://img.shields.io/badge/Open_to_Work-Python%20%E2%80%A2%20Backend%20%E2%80%A2%20AI-2da44e?style=flat-square&labelColor=161b22" alt="Open to Work" />
 </p>
 
-I build asynchronous backend services, document intelligence pipelines, and local-first RAG architectures. Graduated in Computer Science (Batch of 2025) with a strong foundation in core algorithms and systems. The part of engineering I enjoy most is exploring new ideas, diving deep into how tools work under the hood, and building projects that push me to learn and grow both technically and personally.
+Computer Science graduate focused on backend engineering and AI-powered applications. I build backend services, document-processing pipelines, and retrieval-augmented generation systems, while contributing to open-source developer tools. I enjoy exploring how software works under the hood and applying that knowledge to practical engineering problems.
 
 <table>
   <tr>
-    <td width="22%"><strong>Focus</strong></td>
-    <td>Document intelligence (two-phase OCR &amp; orientation correction), low-latency hybrid RAG, agent toolchains, and async backend services.</td>
+    <td width="22%"><strong>Core work</strong></td>
+    <td>Backend development, document intelligence, hybrid RAG, AI applications, and developer tooling.</td>
   </tr>
   <tr>
-    <td><strong>Currently focusing</strong></td>
-    <td>Deepening systems design, sharpening core algorithms and backend stack depth, and mastering AI pair-programming workflows.</td>
+    <td><strong>Current focus</strong></td>
+    <td>System design, backend architecture, algorithms, and practical AI engineering.</td>
   </tr>
   <tr>
     <td><strong>Education</strong></td>
@@ -106,30 +106,30 @@ I build asynchronous backend services, document intelligence pipelines, and loca
   <sub>Updated nightly via GitHub Actions with <a href="https://github.com/Aayushyaash/pr-showcase">pr-showcase</a> · <a href="https://github.com/search?q=author%3AAayushyaash+is%3Apr+-user%3AAayushyaash&type=pullrequests">all pull requests →</a></sub>
 </p>
 
-## <img src="assets/emojis/Floppy Disk.png" width="22px" height="22px" valign="middle" alt="Projects"/> Featured projects
+## <img src="assets/emojis/Floppy%20Disk.png" width="22px" height="22px" valign="middle" alt="Projects"/> Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aayushyaash/Bharat-ID-Validator">Bharat-ID-Validator</a></h3>
-      <p>FastAPI pipeline for Indian identity document classification and OCR field extraction. Implemented two-phase OCR with YOLO-based orientation correction to eliminate text extraction noise on skewed scans. Achieved 98%+ classification accuracy across 7 document formats (50+ field classes) and ~80% latency reduction over naive whole-image OCR passes.</p>
+      <p>FastAPI pipeline for Indian identity document classification and OCR field extraction across 7 document formats. Combines YOLO-based document and field detection with PaddleOCR orientation classification (0°/90°/180°/270° OpenCV rotation) and a two-phase OCR fallback.</p>
       <sub><code>FastAPI</code> <code>PyTorch</code> <code>YOLO</code> <code>PaddleOCR</code> <code>OpenCV</code> <code>Pydantic</code> <code>pytest</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aayushyaash/Rag-chatbot">Rag-chatbot</a></h3>
-      <p>Privacy-first local RAG engine for multi-document querying. Built hybrid semantic + BM25 keyword search unified via Reciprocal Rank Fusion (RRF) to eliminate vector-only precision loss on precise domain identifiers. Features local ChromaDB chunk storage and switchable local/cloud inference pipeline with deduplication.</p>
+      <p>Multi-document RAG engine with local ChromaDB storage and switchable embeddings (local HuggingFace or Gemini) paired with Gemini-based answer generation. Combines semantic similarity and BM25 keyword search via Reciprocal Rank Fusion (RRF) with chunk deduplication.</p>
       <sub><code>FastAPI</code> <code>ChromaDB</code> <code>PyTorch</code> <code>HuggingFace</code> <code>Gemini API</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://mitraproductions.com/">MITRA Theatre</a> <sub>client project</sub></h3>
-      <p>Live cinematic website built independently for a live theatre production organization. Engineered an automated local validation pipeline (Husky pre-commit/pre-push hooks, Knip dead-code detection, Conventional Commits) paired with Vitest and Playwright browser integration testing.</p>
+      <p>Production website built independently for a theatre production organization using React 19, TypeScript, Vite, and Framer Motion. Includes an automated local validation pipeline (Husky hooks, Knip dead-code detection, Conventional Commits) with Vitest unit and Playwright browser integration tests.</p>
       <sub><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Framer Motion</code> <code>Vitest</code> <code>Playwright</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aayushyaash/MindMate-AI">MindMate-AI</a> <sub>team project</sub></h3>
-      <p>Collaborative AI mental health platform. Engineered the real-time voice pipeline (Twilio WebRTC + ElevenLabs TTS), asynchronous WebSocket consumers for low-latency session messaging, automated PHQ-9 clinical assessment workflows, and JWT authentication.</p>
+      <p>Collaborative AI mental health platform built with Django, Redis Channels, and WebSockets, integrating Twilio media streams, ElevenLabs Conversational AI, and PHQ-9 workflows. Refactored core service layers, split view modules, fixed N+1 queries, and added unit tests.</p>
       <sub><code>Django</code> <code>Redis Channels</code> <code>WebSockets</code> <code>Twilio</code> <code>ElevenLabs</code></sub>
     </td>
   </tr>
@@ -137,21 +137,25 @@ I build asynchronous backend services, document intelligence pipelines, and loca
 
 <p align="right"><sub><a href="https://github.com/Aayushyaash?tab=repositories&type=source">all repositories →</a></sub></p>
 
-## <img src="assets/emojis/Hammer and Wrench.png" width="22px" height="22px" valign="middle" alt="Skills"/> Technical skills
+## <img src="assets/emojis/Hammer%20and%20Wrench.png" width="22px" height="22px" valign="middle" alt="Skills"/> Technical skills
 
 ### Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-### Backend & Data
+### Backend
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+</p>
+
+### Databases & Storage
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/ChromaDB-FF6600?style=flat-square&logo=databricks&logoColor=white" alt="ChromaDB" />
 </p>
@@ -159,15 +163,20 @@ I build asynchronous backend services, document intelligence pipelines, and loca
 ### AI & Computer Vision
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=target&logoColor=black" alt="YOLO" />
+  <img src="https://img.shields.io/badge/PaddleOCR-2932E1?style=flat-square&logo=baidu&logoColor=white" alt="PaddleOCR" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace" />
 </p>
 
-### Frontend & DevOps
+### Frontend
 <p>
   <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+</p>
+
+### Tools & Infrastructure
+<p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
@@ -175,7 +184,7 @@ I build asynchronous backend services, document intelligence pipelines, and loca
 
 ## Contact
 
-Open to full-time **Python Backend Engineer**, **AI Engineer**, and **Software Engineer** roles (Remote or On-site).
+Seeking internship and entry-level opportunities across backend, AI, full-stack, and software engineering.
 
 - **Email**: [aayushyaash@outlook.com](mailto:aayushyaash@outlook.com)
 - **LinkedIn**: [linkedin.com/in/aayush-yash](https://linkedin.com/in/aayush-yash)
@@ -184,7 +193,7 @@ Open to full-time **Python Backend Engineer**, **AI Engineer**, and **Software E
 ---
 
 <p align="center">
-  <img src="assets/emojis/High Voltage.png" width="16px" height="16px" valign="middle"/> <b>Fun fact:</b> I enjoy music <img src="assets/emojis/Musical Notes.png" width="16px" height="16px" valign="middle"/>, anime <img src="assets/emojis/Television.png" width="16px" height="16px" valign="middle"/>, and reading light novels <img src="assets/emojis/Books.png" width="16px" height="16px" valign="middle"/>
+  <img src="assets/emojis/High%20Voltage.png" width="16px" height="16px" valign="middle" alt="High Voltage"/> <b>Fun fact:</b> I enjoy music <img src="assets/emojis/Musical%20Notes.png" width="16px" height="16px" valign="middle" alt="Musical Notes"/>, anime <img src="assets/emojis/Television.png" width="16px" height="16px" valign="middle" alt="Television"/>, and reading light novels <img src="assets/emojis/Books.png" width="16px" height="16px" valign="middle" alt="Books"/>
 </p>
 
 <p align="center">
@@ -192,5 +201,5 @@ Open to full-time **Python Backend Engineer**, **AI Engineer**, and **Software E
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="Footer wave"/>
 </p>
