@@ -39,9 +39,9 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <!-- CONTRIB:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/pull_requests-18-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/pull_requests-19-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
   <img src="https://img.shields.io/badge/merged-17-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/badge/in_review-1-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
+  <img src="https://img.shields.io/badge/in_review-2-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
   <img src="https://img.shields.io/badge/projects-4-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" alt="Projects" />
 </p>
 
@@ -84,7 +84,10 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### In review
 
 <details>
-<summary><b>1 open pull requests across 1 repositories</b></summary>
+<summary><b>2 open pull requests across 2 repositories</b></summary>
+
+**<img src="https://avatars.githubusercontent.com/u/325874003?s=64&v=4" width="16" height="16" valign="middle" alt="pyrefly-org" /> [`pyrefly-org/pyrefly`](https://github.com/pyrefly-org/pyrefly "A fast type checker and language server for Python")**<br/><sub>A fast type checker and language server for Python</sub>
+- [#5896](https://github.com/pyrefly-org/pyrefly/pull/5896) feat: render Google-style docstring sections in hover
 
 **<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**<br/><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub>
 - [#5279](https://github.com/rtk-ai/rtk/pull/5279) feat: add passive version check notification
@@ -96,7 +99,7 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <p align="left">
   <a href="https://github.com/QwenLM/qwen-code" title="An open-source AI coding agent that lives in your terminal."><img alt="QwenLM/qwen-code stars" src="https://img.shields.io/static/v1?label=QwenLM%2Fqwen-code&message=31k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
-  <a href="https://github.com/backnotprop/plannotator" title="The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."><img alt="backnotprop/plannotator stars" src="https://img.shields.io/static/v1?label=backnotprop%2Fplannotator&message=16k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/backnotprop/plannotator" title="The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."><img alt="backnotprop/plannotator stars" src="https://img.shields.io/static/v1?label=backnotprop%2Fplannotator&message=17k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/pyrefly-org/pyrefly" title="A fast type checker and language server for Python"><img alt="pyrefly-org/pyrefly stars" src="https://img.shields.io/static/v1?label=pyrefly-org%2Fpyrefly&message=7.3k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/rtk-ai/rtk" title="CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"><img alt="rtk-ai/rtk stars" src="https://img.shields.io/static/v1?label=rtk-ai%2Frtk&message=89k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
 </p>
