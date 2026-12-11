@@ -39,9 +39,9 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <!-- CONTRIB:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/pull_requests-26-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
-  <img src="https://img.shields.io/badge/merged-24-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/badge/in_review-2-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
+  <img src="https://img.shields.io/badge/pull_requests-30-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/merged-27-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
+  <img src="https://img.shields.io/badge/in_review-3-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
   <img src="https://img.shields.io/badge/projects-5-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" alt="Projects" />
 </p>
 
@@ -49,14 +49,14 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### Merged upstream
 
 **<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**<br/><sub>Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox</sub>
+- [#559](https://github.com/RayTrace-Inc/RayTrace/pull/559) fix(sandbox): allow exec on the sandbox /tmp tmpfs
+- [#551](https://github.com/RayTrace-Inc/RayTrace/pull/551) fix(windows): deflake doctor, human-labels and share tests
+- [#549](https://github.com/RayTrace-Inc/RayTrace/pull/549) fix(windows): fix path assumptions in three tests
 - [#490](https://github.com/RayTrace-Inc/RayTrace/pull/490) fix(windows): resolve Windows test failures and MCP/transcript bugs
 - [#482](https://github.com/RayTrace-Inc/RayTrace/pull/482) fix(windows): handle guest paths with POSIX semantics
-- [#409](https://github.com/RayTrace-Inc/RayTrace/pull/409) fix(redact): mask OpenRouter, GitLab, npm, and HF tokens in traces
-- [#397](https://github.com/RayTrace-Inc/RayTrace/pull/397) fix(windows): skip POSIX-only fake tests and launch npm via cmd.exe
-- [#367](https://github.com/RayTrace-Inc/RayTrace/pull/367) fix(windows): canonicalize guest paths and prevent sandbox CLI abort
 
 <details>
-<summary><b>View 19 more merged pull requests</b></summary>
+<summary><b>View 22 more merged pull requests</b></summary>
 
 **<img src="https://avatars.githubusercontent.com/u/325874003?s=64&v=4" width="16" height="16" valign="middle" alt="pyrefly-org" /> [`pyrefly-org/pyrefly`](https://github.com/pyrefly-org/pyrefly "A fast type checker and language server for Python")**
 - [#5896](https://github.com/pyrefly-org/pyrefly/pull/5896) feat: render Google-style docstring sections in hover
@@ -72,6 +72,12 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 - [#5180](https://github.com/pyrefly-org/pyrefly/pull/5180) fix: skip missing-super-call checks in TYPE_CHECKING blocks
 - [#5098](https://github.com/pyrefly-org/pyrefly/pull/5098) fix: recognize @override on property getter with setter
 
+**<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**
+- [#409](https://github.com/RayTrace-Inc/RayTrace/pull/409) fix(redact): mask OpenRouter, GitLab, npm, and HF tokens in traces
+- [#397](https://github.com/RayTrace-Inc/RayTrace/pull/397) fix(windows): skip POSIX-only fake tests and launch npm via cmd.exe
+- [#367](https://github.com/RayTrace-Inc/RayTrace/pull/367) fix(windows): canonicalize guest paths and prevent sandbox CLI abort
+- [#348](https://github.com/RayTrace-Inc/RayTrace/pull/348) fix(tests): prevent Windows test suite hangs during cleanup
+
 **<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**
 - [#4343](https://github.com/rtk-ai/rtk/pull/4343) fix(hooks): recognize configured agent hooks in warning check (#913)
 - [#4335](https://github.com/rtk-ai/rtk/pull/4335) fix(init): migrate legacy Antigravity rules on install and uninstall (#4317)
@@ -84,19 +90,17 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 **<img src="https://avatars.githubusercontent.com/u/141221163?s=64&v=4" width="16" height="16" valign="middle" alt="QwenLM" /> [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code "An open-source AI coding agent that lives in your terminal.")**
 - [#1890](https://github.com/QwenLM/qwen-code/pull/1890) fix(windows): resolve silent failures caused by CRLF line endings (#1868)
 
-**<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**
-- [#348](https://github.com/RayTrace-Inc/RayTrace/pull/348) fix(tests): prevent Windows test suite hangs during cleanup
-
 </details>
 
 
 ### In review
 
 <details>
-<summary><b>2 open pull requests across 2 repositories</b></summary>
+<summary><b>3 open pull requests across 2 repositories</b></summary>
 
 **<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**<br/><sub>Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox</sub>
-- [#510](https://github.com/RayTrace-Inc/RayTrace/pull/510) fix(test): resolve vite config path and isolate metering home on Windows
+- [#563](https://github.com/RayTrace-Inc/RayTrace/pull/563) fix(sandbox): report setup failures by name and retry image build
+- [#514](https://github.com/RayTrace-Inc/RayTrace/pull/514) test(helpers): add temp-dir helpers and migrate sync cleanup in core tests
 
 **<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**<br/><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub>
 - [#5279](https://github.com/rtk-ai/rtk/pull/5279) feat: add passive version check notification
@@ -108,10 +112,10 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <p align="left">
   <a href="https://github.com/QwenLM/qwen-code" title="An open-source AI coding agent that lives in your terminal."><img alt="QwenLM/qwen-code stars" src="https://img.shields.io/static/v1?label=QwenLM%2Fqwen-code&message=31k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
-  <a href="https://github.com/RayTrace-Inc/RayTrace" title="Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox"><img alt="RayTrace-Inc/RayTrace stars" src="https://img.shields.io/static/v1?label=RayTrace-Inc%2FRayTrace&message=160&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/RayTrace-Inc/RayTrace" title="Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox"><img alt="RayTrace-Inc/RayTrace stars" src="https://img.shields.io/static/v1?label=RayTrace-Inc%2FRayTrace&message=161&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/backnotprop/plannotator" title="The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."><img alt="backnotprop/plannotator stars" src="https://img.shields.io/static/v1?label=backnotprop%2Fplannotator&message=17k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/pyrefly-org/pyrefly" title="A fast type checker and language server for Python"><img alt="pyrefly-org/pyrefly stars" src="https://img.shields.io/static/v1?label=pyrefly-org%2Fpyrefly&message=7.3k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
-  <a href="https://github.com/rtk-ai/rtk" title="CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"><img alt="rtk-ai/rtk stars" src="https://img.shields.io/static/v1?label=rtk-ai%2Frtk&message=89k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/rtk-ai/rtk" title="CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"><img alt="rtk-ai/rtk stars" src="https://img.shields.io/static/v1?label=rtk-ai%2Frtk&message=90k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
 </p>
 <!-- CONTRIB:END -->
 
