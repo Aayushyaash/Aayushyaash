@@ -39,9 +39,9 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <!-- CONTRIB:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/pull_requests-44-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/pull_requests-41-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
   <img src="https://img.shields.io/badge/merged-39-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/badge/in_review-5-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
+  <img src="https://img.shields.io/badge/in_review-2-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
   <img src="https://img.shields.io/badge/projects-5-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" alt="Projects" />
 </p>
 
@@ -108,13 +108,10 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### In review
 
 <details>
-<summary><b>5 open pull requests across 2 repositories</b></summary>
+<summary><b>2 open pull requests across 2 repositories</b></summary>
 
 **<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**<br/><sub>Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox</sub>
 - [#870](https://github.com/RayTrace-Inc/RayTrace/pull/870) fix(proxy): redact EVIDENCE_VIEWER responses in runtime and viewer routes
-- [#860](https://github.com/RayTrace-Inc/RayTrace/pull/860) fix(redact): preserve argv element boundaries for spaced secrets
-- [#859](https://github.com/RayTrace-Inc/RayTrace/pull/859) fix(report): unify report redaction onto createRedactor strict mode
-- [#856](https://github.com/RayTrace-Inc/RayTrace/pull/856) fix(redact): fix keyed, quoted, flag, argv, and redirect masking
 
 **<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**<br/><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub>
 - [#5279](https://github.com/rtk-ai/rtk/pull/5279) feat: add passive version check notification
