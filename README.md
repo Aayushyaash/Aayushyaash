@@ -40,8 +40,8 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 <!-- CONTRIB:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/pull_requests-41-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
-  <img src="https://img.shields.io/badge/merged-39-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/badge/in_review-2-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
+  <img src="https://img.shields.io/badge/merged-40-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
+  <img src="https://img.shields.io/badge/in_review-1-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
   <img src="https://img.shields.io/badge/projects-5-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" alt="Projects" />
 </p>
 
@@ -49,16 +49,17 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### Merged upstream
 
 **<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**<br/><sub>Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox</sub>
+- [#870](https://github.com/RayTrace-Inc/RayTrace/pull/870) fix(proxy): redact EVIDENCE_VIEWER responses in runtime and viewer routes
 - [#791](https://github.com/RayTrace-Inc/RayTrace/pull/791) cleanup: remove four unused exports
 - [#721](https://github.com/RayTrace-Inc/RayTrace/pull/721) fix(playground): drain active runs on close and stabilize test teardown
 - [#683](https://github.com/RayTrace-Inc/RayTrace/pull/683) fix(sandbox): refresh broker file and .gitconfig on start
 - [#667](https://github.com/RayTrace-Inc/RayTrace/pull/667) fix(sandbox): harden bridge parsing, atomic writes, and Lima detection
-- [#635](https://github.com/RayTrace-Inc/RayTrace/pull/635) fix(sandbox): decouple local bridge address from DNS choice
 
 <details>
-<summary><b>View 34 more merged pull requests</b></summary>
+<summary><b>View 35 more merged pull requests</b></summary>
 
 **<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**
+- [#635](https://github.com/RayTrace-Inc/RayTrace/pull/635) fix(sandbox): decouple local bridge address from DNS choice
 - [#600](https://github.com/RayTrace-Inc/RayTrace/pull/600) fix(windows): remove host assumptions from five tests
 - [#579](https://github.com/RayTrace-Inc/RayTrace/pull/579) fix(redact): close report-only secret leaks in PR comments
 - [#573](https://github.com/RayTrace-Inc/RayTrace/pull/573) fix(sandbox): fall through on empty DNS state files instead of crashing
@@ -108,10 +109,7 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### In review
 
 <details>
-<summary><b>2 open pull requests across 2 repositories</b></summary>
-
-**<img src="https://avatars.githubusercontent.com/u/364032825?s=64&v=4" width="16" height="16" valign="middle" alt="RayTrace-Inc" /> [`RayTrace-Inc/RayTrace`](https://github.com/RayTrace-Inc/RayTrace "Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox")**<br/><sub>Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox</sub>
-- [#870](https://github.com/RayTrace-Inc/RayTrace/pull/870) fix(proxy): redact EVIDENCE_VIEWER responses in runtime and viewer routes
+<summary><b>1 open pull requests across 1 repositories</b></summary>
 
 **<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**<br/><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub>
 - [#5279](https://github.com/rtk-ai/rtk/pull/5279) feat: add passive version check notification
