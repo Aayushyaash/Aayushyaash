@@ -39,9 +39,9 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 
 <!-- CONTRIB:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/pull_requests-41-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/pull_requests-40-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" alt="PRs" />
   <img src="https://img.shields.io/badge/merged-40-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/badge/in_review-1-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
+  <img src="https://img.shields.io/badge/in_review-0-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" alt="In Review" />
   <img src="https://img.shields.io/badge/projects-5-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" alt="Projects" />
 </p>
 
@@ -100,19 +100,8 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 - [#1669](https://github.com/backnotprop/plannotator/pull/1669) fix(ai): show friendly error when opencode CLI is unavailable
 - [#1658](https://github.com/backnotprop/plannotator/pull/1658) fix(ui): style Ask AI dropdown options for dark themes
 
-**<img src="https://avatars.githubusercontent.com/u/141221163?s=64&v=4" width="16" height="16" valign="middle" alt="QwenLM" /> [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code "An open-source AI coding agent that lives in your terminal.")**
+**<img src="https://avatars.githubusercontent.com/u/141221163?s=64&v=4" width="16" height="16" valign="middle" alt="QwenLM" /> [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.")**
 - [#1890](https://github.com/QwenLM/qwen-code/pull/1890) fix(windows): resolve silent failures caused by CRLF line endings (#1868)
-
-</details>
-
-
-### In review
-
-<details>
-<summary><b>1 open pull requests across 1 repositories</b></summary>
-
-**<img src="https://avatars.githubusercontent.com/u/258253854?s=64&v=4" width="16" height="16" valign="middle" alt="rtk-ai" /> [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies")**<br/><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub>
-- [#5279](https://github.com/rtk-ai/rtk/pull/5279) feat: add passive version check notification
 
 </details>
 
@@ -120,7 +109,7 @@ Computer Science graduate focused on backend engineering and AI-powered applicat
 ### Contributed to
 
 <p align="left">
-  <a href="https://github.com/QwenLM/qwen-code" title="An open-source AI coding agent that lives in your terminal."><img alt="QwenLM/qwen-code stars" src="https://img.shields.io/static/v1?label=QwenLM%2Fqwen-code&message=31k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/QwenLM/qwen-code" title="Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK."><img alt="QwenLM/qwen-code stars" src="https://img.shields.io/static/v1?label=QwenLM%2Fqwen-code&message=31k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/RayTrace-Inc/RayTrace" title="Sandbox to create a local isolation for agentic run. &quot;Eye of Sauron&quot; for agents, observe everything from file access to network calls with rayTrace sandbox"><img alt="RayTrace-Inc/RayTrace stars" src="https://img.shields.io/static/v1?label=RayTrace-Inc%2FRayTrace&message=166&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/backnotprop/plannotator" title="The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."><img alt="backnotprop/plannotator stars" src="https://img.shields.io/static/v1?label=backnotprop%2Fplannotator&message=18k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
   <a href="https://github.com/pyrefly-org/pyrefly" title="A fast type checker and language server for Python"><img alt="pyrefly-org/pyrefly stars" src="https://img.shields.io/static/v1?label=pyrefly-org%2Fpyrefly&message=7.3k&color=1f6feb&labelColor=0d1117&style=flat-square&logo=github" /></a>
